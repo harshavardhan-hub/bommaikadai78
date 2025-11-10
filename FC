@@ -1,0 +1,108 @@
+bommaikadai78/
+│
+├── public/
+│   ├── assets/
+│   │   ├── hero/
+│   │   │   └── .gitkeep
+│   │   ├── categories/
+│   │   │   └── .gitkeep
+│   │   ├── products/
+│   │   │   └── .gitkeep
+│   │   └── icons/
+│   │       └── .gitkeep
+│   ├── favicon.ico
+│   ├── manifest.json
+│   └── robots.txt
+│
+├── src/
+│   ├── assets/
+│   │   ├── logo.svg
+│   │   └── placeholder.jpg
+│   │
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── Button.jsx
+│   │   │   ├── Badge.jsx
+│   │   │   ├── Rating.jsx
+│   │   │   ├── Price.jsx
+│   │   │   ├── Quantity.jsx
+│   │   │   ├── Skeleton.jsx
+│   │   │   ├── EmptyState.jsx
+│   │   │   └── LoadingSpinner.jsx
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── Header.jsx
+│   │   │   ├── MegaMenu.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── AnnouncementBar.jsx
+│   │   │   └── Layout.jsx
+│   │   │
+│   │   ├── cards/
+│   │   │   ├── ProductCard.jsx
+│   │   │   └── CollectionCard.jsx
+│   │   │
+│   │   └── sections/
+│   │       ├── Hero.jsx
+│   │       ├── FlashSale.jsx
+│   │       ├── HotSelling.jsx
+│   │       ├── Newsletter.jsx
+│   │       └── Categories.jsx
+│   │
+│   ├── data/
+│   │   ├── products.json
+│   │   ├── collections.json
+│   │   └── policies.json
+│   │
+│   ├── hooks/
+│   │   ├── useSEO.js
+│   │   ├── useQuery.js
+│   │   └── useCountdown.js
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Collections.jsx
+│   │   ├── CollectionView.jsx
+│   │   ├── Product.jsx
+│   │   ├── Cart.jsx
+│   │   ├── Checkout.jsx
+│   │   ├── Orders.jsx
+│   │   ├── Contact.jsx
+│   │   ├── About.jsx
+│   │   ├── Policy.jsx
+│   │   ├── Search.jsx
+│   │   └── NotFound.jsx
+│   │   └── Products.jsx
+│   │   └── Wishlist.jsx
+│   │   └── Compare.jsx
+│   │   └── FlashSale.jsx
+│   │
+│   ├── store/
+│   │   ├── cartStore.js
+│   │   ├── wishlistStore.js
+│   │   ├── compareStore.js
+│   │   └── uiStore.js
+│   │
+│   ├── utils/
+│   │   ├── currency.js
+│   │   ├── discount.js
+│   │   ├── slug.js
+│   │   ├── seo.js
+│   │   └── formatters.js
+│   │   └── collections.js
+│   │
+│   ├── styles/
+│   │   ├── theme.scss
+│   │   └── index.css
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── router.jsx
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vite.config.js
+├── index.html
+└── README.md

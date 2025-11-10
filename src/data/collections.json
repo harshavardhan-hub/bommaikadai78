@@ -1,0 +1,94 @@
+{
+  "collections": [
+    {
+      "id": "1",
+      "name": "Educational Toys",
+      "handle": "educational-toys",
+      "description": "Toys that teach while they entertain. Perfect for developing cognitive skills and creativity.",
+      "image": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600&h=400&fit=crop&q=80",
+      "icon": "GraduationCap",
+      "isFeatured": true,
+      "order": 1
+    },
+    {
+      "id": "2",
+      "name": "Soft Toys",
+      "handle": "soft-toys",
+      "description": "Cuddly companions for comfort and play. Premium quality plush toys in various sizes.",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=400&fit=crop&q=80",
+      "icon": "Heart",
+      "isFeatured": true,
+      "order": 2
+    },
+    {
+      "id": "3",
+      "name": "Remote Control Toys",
+      "handle": "remote-control-toys",
+      "description": "High-speed RC cars, drones, and vehicles for outdoor adventures.",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop&q=80",
+      "icon": "Gamepad2",
+      "isFeatured": true,
+      "order": 3
+    },
+    {
+      "id": "4",
+      "name": "Action Figures",
+      "handle": "action-figures",
+      "description": "Collectible action figures from popular characters and franchises.",
+      "image": "https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=600&h=400&fit=crop&q=80",
+      "icon": "Zap",
+      "isFeatured": true,
+      "order": 4
+    },
+    {
+      "id": "5",
+      "name": "Arts & Crafts",
+      "handle": "arts-crafts",
+      "description": "Creative kits for young artists. Painting, drawing, and craft supplies.",
+      "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&h=400&fit=crop&q=80",
+      "icon": "Palette",
+      "isFeatured": true,
+      "order": 5
+    },
+    {
+      "id": "6",
+      "name": "Outdoor Toys",
+      "handle": "outdoor-toys",
+      "description": "Active play toys for outdoor fun. Sports equipment and adventure gear.",
+      "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600&h=400&fit=crop&q=80",
+      "icon": "TreePine",
+      "isFeatured": true,
+      "order": 6
+    },
+    {
+      "id": "7",
+      "name": "Musical Toys",
+      "handle": "musical-toys",
+      "description": "Instruments and musical toys that inspire a love for music.",
+      "image": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600&h=400&fit=crop&q=80",
+      "icon": "Music",
+      "isFeatured": false,
+      "order": 7
+    },
+    {
+      "id": "8",
+      "name": "Dolls & Accessories",
+      "handle": "dolls-accessories",
+      "description": "Beautiful dolls and playsets with furniture and accessories.",
+      "image": "https://images.unsplash.com/photo-1578663248003-304417cbf1f1?w=600&h=400&fit=crop&q=80",
+      "icon": "Baby",
+      "isFeatured": false,
+      "order": 8
+    },
+    {
+      "id": "9",
+      "name": "Pretend Play",
+      "handle": "pretend-play",
+      "description": "Role-playing toys that spark imagination. Kitchens, doctor sets, and more.",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=600&h=400&fit=crop&q=80",
+      "icon": "Sparkles",
+      "isFeatured": false,
+      "order": 9
+    }
+  ]
+}

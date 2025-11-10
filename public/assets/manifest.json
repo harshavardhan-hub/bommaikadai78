@@ -1,0 +1,16 @@
+{
+  "name": "Bommaikadai78",
+  "short_name": "Bommaikadai78",
+  "description": "Toys that Spark Joy!",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#EF4444",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

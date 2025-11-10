@@ -1,0 +1,152 @@
+{
+  "policies": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "lastUpdated": "2025-11-01",
+      "content": [
+        {
+          "heading": "Information We Collect",
+          "text": "We collect information you provide directly to us when you create an account, place an order, contact customer service, or participate in surveys or promotions. This includes your name, email address, shipping address, phone number, and payment information."
+        },
+        {
+          "heading": "How We Use Your Information",
+          "text": "We use the information we collect to process your orders, communicate with you about your purchases, provide customer support, send promotional emails (with your consent), improve our services, and comply with legal obligations."
+        },
+        {
+          "heading": "Information Sharing",
+          "text": "We do not sell your personal information. We may share your data with service providers who help us operate our business (payment processors, shipping companies), when required by law, or to protect our rights and safety."
+        },
+        {
+          "heading": "Data Security",
+          "text": "We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, or destruction. However, no internet transmission is completely secure."
+        },
+        {
+          "heading": "Your Rights",
+          "text": "You have the right to access, correct, or delete your personal information. You can also opt out of marketing communications at any time. Contact us at privacy@bommaikadai78.com to exercise these rights."
+        },
+        {
+          "heading": "Cookies",
+          "text": "We use cookies and similar technologies to enhance your browsing experience, analyze site traffic, and personalize content. You can control cookies through your browser settings."
+        },
+        {
+          "heading": "Contact Us",
+          "text": "If you have questions about this Privacy Policy, please contact us at privacy@bommaikadai78.com or call +91 98765 43210."
+        }
+      ]
+    },
+    "refund": {
+      "title": "Refund & Return Policy",
+      "lastUpdated": "2025-11-01",
+      "content": [
+        {
+          "heading": "Return Window",
+          "text": "We offer a 7-day return policy from the date of delivery. Products must be unused, in original packaging, with all tags attached. Custom or personalized items are not eligible for return."
+        },
+        {
+          "heading": "Return Process",
+          "text": "To initiate a return, contact our customer service at returns@bommaikadai78.com with your order number and reason for return. We'll provide a return shipping label and instructions. Please pack the item securely."
+        },
+        {
+          "heading": "Refund Method",
+          "text": "Once we receive and inspect your return, we'll process your refund within 5-7 business days. Refunds will be issued to the original payment method. Shipping charges are non-refundable unless the return is due to our error."
+        },
+        {
+          "heading": "Exchange Policy",
+          "text": "We currently don't offer direct exchanges. If you need a different size or color, please return the original item for a refund and place a new order."
+        },
+        {
+          "heading": "Damaged or Defective Items",
+          "text": "If you receive a damaged or defective product, contact us immediately with photos. We'll arrange a free return pickup and send a replacement or issue a full refund, including shipping costs."
+        },
+        {
+          "heading": "Non-Returnable Items",
+          "text": "The following items cannot be returned: opened consumables, custom-made products, clearance/final sale items, and gift cards."
+        },
+        {
+          "heading": "Questions",
+          "text": "For return-related queries, email returns@bommaikadai78.com or call +91 98765 43210."
+        }
+      ]
+    },
+    "shipping": {
+      "title": "Shipping Policy",
+      "lastUpdated": "2025-11-01",
+      "content": [
+        {
+          "heading": "Shipping Areas",
+          "text": "We currently ship across India. Metro cities typically receive orders within 3-5 business days, while other locations may take 5-7 business days. Remote areas may require additional time."
+        },
+        {
+          "heading": "Shipping Charges",
+          "text": "Free shipping on orders above ₹999. For orders below ₹999, a flat shipping fee of ₹99 applies. Express shipping is available for an additional ₹199."
+        },
+        {
+          "heading": "Order Processing",
+          "text": "Orders are processed within 1-2 business days (Monday-Saturday, excluding holidays). You'll receive a tracking number via email once your order ships."
+        },
+        {
+          "heading": "Delivery Partners",
+          "text": "We partner with reliable courier services including Bluedart, Delhivery, and India Post for safe and timely delivery."
+        },
+        {
+          "heading": "Tracking Your Order",
+          "text": "Once shipped, you can track your order using the tracking number provided in your confirmation email. Visit our Orders page or the courier's website for real-time updates."
+        },
+        {
+          "heading": "Delivery Issues",
+          "text": "If you don't receive your order within the expected timeframe, or if there are delivery issues, contact support@bommaikadai78.com immediately. We'll work with the courier to resolve the issue."
+        },
+        {
+          "heading": "Address Changes",
+          "text": "Contact us within 2 hours of placing your order to change the delivery address. Once shipped, address changes may not be possible."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "lastUpdated": "2025-11-01",
+      "content": [
+        {
+          "heading": "Acceptance of Terms",
+          "text": "By accessing and using Bommaikadai78.com, you accept and agree to be bound by these Terms of Service. If you do not agree, please do not use our website or services."
+        },
+        {
+          "heading": "Use of Website",
+          "text": "You must be at least 18 years old to make purchases. You agree to provide accurate information and keep your account credentials secure. You're responsible for all activities under your account."
+        },
+        {
+          "heading": "Product Information",
+          "text": "We strive for accuracy in product descriptions, images, and pricing. However, we don't guarantee that all information is error-free. We reserve the right to correct errors and update information without prior notice."
+        },
+        {
+          "heading": "Pricing and Payment",
+          "text": "All prices are in Indian Rupees (INR) and include applicable taxes. We accept credit/debit cards, UPI, net banking, and digital wallets. Payment must be received before order processing."
+        },
+        {
+          "heading": "Order Acceptance",
+          "text": "We reserve the right to refuse or cancel any order for reasons including product availability, errors in pricing/description, or suspected fraud."
+        },
+        {
+          "heading": "Intellectual Property",
+          "text": "All content on this website, including logos, images, text, and design, is owned by Bommaikadai78 and protected by copyright laws. You may not reproduce, distribute, or create derivative works without permission."
+        },
+        {
+          "heading": "Limitation of Liability",
+          "text": "Bommaikadai78 is not liable for indirect, incidental, or consequential damages arising from the use of our website or products. Our liability is limited to the purchase price of the product."
+        },
+        {
+          "heading": "Governing Law",
+          "text": "These Terms are governed by the laws of India. Any disputes will be subject to the exclusive jurisdiction of courts in Chennai, Tamil Nadu."
+        },
+        {
+          "heading": "Changes to Terms",
+          "text": "We may update these Terms at any time. Continued use of our website constitutes acceptance of revised Terms."
+        },
+        {
+          "heading": "Contact",
+          "text": "For questions about these Terms, contact legal@bommaikadai78.com."
+        }
+      ]
+    }
+  }
+}
